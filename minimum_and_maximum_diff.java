@@ -1,6 +1,6 @@
 import java.util.Arrays;
 
-public class MinMaxDifference {
+public class minimum_and_maximum_diff {
     public static void main(String[] args) {
 
         int[] arr = {5, 2, 8, 12, 3};
