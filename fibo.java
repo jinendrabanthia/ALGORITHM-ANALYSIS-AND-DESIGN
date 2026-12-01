@@ -23,5 +23,5 @@ public class fibo {
         }
 
         sc.close();
-    }
+   }
 }
